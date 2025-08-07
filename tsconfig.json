@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "sourceMap": true,
+    "allowJs": true,
+    "module": "ESNext",
+    "jsx": "react-jsx",
+    "alwaysStrict": true,
+    "declaration": true,
+    "noImplicitAny": true,
+    "importHelpers": true,
+    "moduleResolution": "Node",
+    "noImplicitReturns": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "noImplicitThis": false,
+    "removeComments": true,
+    "experimentalDecorators": true,
+    "strictNullChecks": true,
+    "skipLibCheck": true,
+    "isolatedModules": false,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "downlevelIteration": true,
+    "outDir": "/",
+    "types": ["./types"],
+    "paths": {
+      "request": ["./src/request"],
+      "utils/*": ["./src/utils/*"],
+      "utils": ["./src/utils"],
+      "components": ["./src/components"],
+      "components/*": ["./src/components/*"],
+      "routers": ["./src/routers"],
+      "store": ["./src/store"],
+      "pages/*": ["./src/pages/*"],
+      "constants": ["./src/constants"],
+      "constants/*": ["./src/constants/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "exclude": ["node_modules"]
+}

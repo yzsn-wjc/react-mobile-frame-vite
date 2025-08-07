@@ -1,0 +1,21 @@
+{
+  "cSpell.words": [
+    "cnpc",
+    "devicetype",
+    "jssdk",
+    "maotai",
+    "navigatebar",
+    "THPK",
+    "tianhong",
+    "Wechat",
+    "weixin"
+  ],
+  "css.customData": [".vscode/css-data.json"],
+  "debug.javascript.terminalOptions": {
+    "resolveSourceMapLocations": [
+      "${workspaceFolder}/**",
+      "!**/node_modules/**",
+      "**/node_modules/.vite-temp/**"
+    ]
+  }
+}
